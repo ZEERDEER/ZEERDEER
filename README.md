@@ -14,8 +14,7 @@
 
 ### 👋 关于我
 
-- 🎮 PC 玩家，Steam 国区
-- 📱 iOS 侧载玩家，维护一个 LiveContainer 自动更新源
+- 🎮 PS 与 PC 玩家，Steam 国区
 - 🤖 喜欢把重复的事交给自动化：签到、同步、部署
 - 🛠️ 写点小工具和小脚本，解决自己遇到的实际问题
 
@@ -34,20 +33,3 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ZEERDEER&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZEERDEER&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
-
-### ⭐ 精选项目
-
-| 项目 | 简介 |
-| --- | --- |
-| [livecontainer-source](https://github.com/ZEERDEER/livecontainer-source) | LiveContainer 统一自动更新源，每天自动同步上游新版本 |
-| [Scripts](https://github.com/ZEERDEER/Scripts) | Loon / Quantumult X / Surge 脚本与插件合集 |
-| [anyrouter-autolog](https://github.com/ZEERDEER/anyrouter-autolog) | AnyRouter 多账号自动签到 |
-| [CF-Server-Monitor](https://github.com/ZEERDEER/CF-Server-Monitor) | Cloudflare 服务器监控 |
-| [cloudflare_temp_email](https://github.com/ZEERDEER/cloudflare_temp_email) | Cloudflare 免费临时域名邮箱，支持附件与 IMAP |
-| [SteamP2PInfo](https://github.com/ZEERDEER/SteamP2PInfo) | 查看 Steam P2P 连接信息的 C# WPF 小工具 |
-
-### 🐍 贡献
-
-![](https://snakegithub.pages.dev/github-contribution-grid-snake.svg)
-
-<div align="center"> <img src="https://profile-counter.glitch.me/ZEERDEER/count.svg" /> </div>
