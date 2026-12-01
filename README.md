@@ -32,5 +32,5 @@
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ZEERDEER&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZEERDEER&layout=compact&theme=tokyonight&hide_border=true" />
-  <img height="165" src="duolingo-card.svg" />
+  <img height="165" src="duolingo-card.svg?v=2" />
 </div>
